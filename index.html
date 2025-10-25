@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Just Because</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #f5e6d3 0%, #e8d4c0 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            width: 100%;
+            padding: 40px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #8b6f47;
+            margin-bottom: 30px;
+            font-weight: 400;
+            letter-spacing: 2px;
+        }
+
+        .image-container {
+            margin-bottom: 30px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .message-box {
+            background: #faf7f2;
+            border: 2px solid #e8d4c0;
+            border-radius: 8px;
+            padding: 25px;
+            margin-top: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            min-height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .message-box:hover {
+            border-color: #8b6f47;
+            background: #fff9f3;
+        }
+
+        .message-text {
+            font-size: 1.1rem;
+            color: #5a4a3a;
+            line-height: 1.6;
+            font-style: italic;
+        }
+
+        .edit-hint {
+            font-size: 0.85rem;
+            color: #a89968;
+            margin-top: 10px;
+            display: none;
+        }
+
+        .message-box:hover .edit-hint {
+            display: block;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 120px;
+            padding: 15px;
+            font-family: 'Georgia', serif;
+            font-size: 1.1rem;
+            color: #5a4a3a;
+            border: 2px solid #8b6f47;
+            border-radius: 8px;
+            resize: vertical;
+            font-style: italic;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+            justify-content: center;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 0.95rem;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-family: 'Georgia', serif;
+            transition: all 0.3s ease;
+        }
+
+        .save-btn {
+            background: #8b6f47;
+            color: white;
+        }
+
+        .save-btn:hover {
+            background: #6f5a3a;
+        }
+
+        .cancel-btn {
+            background: #e8d4c0;
+            color: #5a4a3a;
+        }
+
+        .cancel-btn:hover {
+            background: #d9c4b0;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .message-text {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>My World</h1>
+        
+        <div class="image-container">
+            <img src="Cream and Brown Vintage Aesthetic Photo Collage.png" alt="Special moment">
+        </div>
+
+        <div class="message-box" id="messageBox">
+            <div id="messageDisplay">
+                <p class="message-text" id="messageText"> Hi love, i just wanted to say thank you for everything. thank you for today, yesterday, and tomorrow. thank you for not giving up. thank you for fighting and surviving in a world full of chaos and mess. thank you for being you. 
+
+I also wanted to say that im very proud of you. im very happy for you for being so strong and to manage crazy things especially in school and in our own personal life. i want you to remember that you're strong and you've got this, we've got this. i also want you to know that ill be here for you always in all ways. 
+
+remember also to rest and take deep breaths when you're having a hard time. don't forget to tell me the things that you feel because im just here ready to listen. I love you so much lovey, you mean the world to me. Iloveyouuuu mwamwamwamwa</p>
+                <p class="edit-hint">I love you</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
